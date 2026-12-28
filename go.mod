@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/coder/websocket v1.8.17
-	github.com/signintech/gopdf v0.39.1
+	github.com/signintech/gopdf v0.40.0
 	go.yaml.in/yaml/v3 v3.0.6
 	golang.org/x/image v0.49.0
 )
